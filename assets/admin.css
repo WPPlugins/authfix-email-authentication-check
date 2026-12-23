@@ -1,0 +1,43 @@
+/* AuthFix: Email Authentication Check - admin page only. */
+.authfix-eac { max-width: 1100px; }
+.authfix-eac-intro { font-size: 14px; color: #50575e; max-width: 760px; }
+.authfix-eac-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 18px 20px; margin: 16px 0; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); }
+.authfix-eac-fields { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; }
+.authfix-eac-field { margin: 0; }
+.authfix-eac-field label { display: block; font-weight: 600; margin-bottom: 6px; }
+.authfix-eac-field .regular-text { width: 260px; }
+.authfix-eac-form-card .description { margin-top: 12px; }
+.authfix-eac-summary { display: flex; gap: 24px; align-items: center; border-left: 6px solid #d63638; }
+.authfix-eac-band-green { border-left-color: #00a32a; }
+.authfix-eac-band-yellow { border-left-color: #dba617; }
+.authfix-eac-score { flex: 0 0 auto; width: 120px; height: 120px; border-radius: 50%; display: flex; align-items: baseline; justify-content: center; padding-top: 36px; box-sizing: border-box; background: #fcf0f1; color: #8a2424; }
+.authfix-eac-band-green .authfix-eac-score { background: #edfaef; color: #00450c; }
+.authfix-eac-band-yellow .authfix-eac-score { background: #fcf9e8; color: #614200; }
+.authfix-eac-score-number { font-size: 42px; font-weight: 700; line-height: 1; }
+.authfix-eac-score-max { font-size: 15px; margin-left: 2px; }
+.authfix-eac-summary-text h2 { margin: 4px 0 6px; font-size: 19px; }
+.authfix-eac-summary-text p { margin: 4px 0; }
+.authfix-eac-domain { font-family: Menlo, Consolas, monospace; font-size: 13px; color: #50575e; }
+.authfix-eac-note { color: #8a2424; font-weight: 600; }
+.authfix-eac-meta { color: #646970; font-size: 12px; }
+.authfix-eac-actions { display: flex; gap: 14px; align-items: center; margin-top: 10px; }
+.authfix-eac-actions form { margin: 0; }
+.authfix-eac-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.authfix-eac-grid .authfix-eac-card { margin: 0; border-top: 4px solid #d63638; }
+.authfix-eac-grid .authfix-eac-status-green { border-top-color: #00a32a; }
+.authfix-eac-grid .authfix-eac-status-yellow { border-top-color: #dba617; }
+.authfix-eac-record-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.authfix-eac-record-head h3 { margin: 0; font-size: 15px; }
+.authfix-eac-record-title { font-weight: 600; margin: 10px 0 4px; }
+.authfix-eac-badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.authfix-eac-badge-green { background: #edfaef; color: #00450c; }
+.authfix-eac-badge-yellow { background: #fcf9e8; color: #614200; }
+.authfix-eac-badge-red { background: #fcf0f1; color: #8a2424; }
+.authfix-eac-raw { background: #f6f7f7; border-radius: 4px; padding: 8px 10px; margin: 10px 0 6px; white-space: pre-wrap; word-break: break-all; max-height: 160px; overflow: auto; }
+.authfix-eac-raw code { background: none; padding: 0; font-size: 12px; }
+.authfix-eac-fixkit { margin-top: 20px; color: #50575e; }
+.authfix-eac-disclaimer { color: #787c82; font-size: 12px; max-width: 760px; }
+@media (max-width: 782px) {
+	.authfix-eac-grid { grid-template-columns: 1fr; }
+	.authfix-eac-summary { flex-direction: column; align-items: flex-start; }
+}
